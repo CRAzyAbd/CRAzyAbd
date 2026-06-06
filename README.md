@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Abdullah 👋
 
-<!--
-**CRAzyAbd/CRAzyAbd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Cybersecurity (Final Year) @ VIT Bhopal — focused on web application security, detection engineering, and applied ML for threat detection.
 
-Here are some ideas to get you started:
+🔨 **What I worked on:** Web Application Firewalls · ML-based intrusion detection · YARA malware scanning · reconnaissance tooling · authentication & token security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛡️ **Recent project:** [NIGHTWATCH](https://github.com/CRAzyAbd/nightwatch) — a dual-layer Web Application Firewall combining a regex rule engine with an ML ensemble (RF + XGBoost + LightGBM), deployed as a Flask reverse proxy with JWT auth, real-time dashboard, and AbuseIPDB threat intel integration.
+
+🔨 **Currently working on:** [py-recon-basics](https://github.com/CRAzyAbd/py-recon-basics) — a Python reconnaissance toolkit covering footprinting and scanning fundamentals.
+
+📜 **Certified:** Microsoft SC-900 · Google IT Support Professional · IBM DevOps · AWS Fundamentals
+
+📫 [LinkedIn](https://www.linkedin.com/in/abdullah-ahsan-b38398221)
