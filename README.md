@@ -4,7 +4,7 @@ B.Tech Cybersecurity (Final Year) @ VIT Bhopal — focused on web application se
 
 🔨 **What I worked on:** Web Application Firewalls · ML-based intrusion detection · YARA malware scanning · reconnaissance tooling · authentication & token security.
 
-🛡️ **Recent project:** [NIGHTWATCH](https://github.com/CRAzyAbd/nightwatch) — a dual-layer Web Application Firewall combining a regex rule engine with an ML ensemble (RF + XGBoost + LightGBM), deployed as a Flask reverse proxy with JWT auth, real-time dashboard, and AbuseIPDB threat intel integration.
+🛡️ **Recent project:** [NIGHTWATCH](https://github.com/CRAzyAbd/nightwatch) — a dual-layer Web Application Firewall combining a regex rule engine with an ML ensemble (RF + XGBoost + LightGBM), deployed as a Flask reverse proxy with JWT auth, real-time dashboard, and AbuseIPDB threat intel Currently working on Android sandbox Malware Analysis.
 
 📜 **Certified:** Microsoft SC-900 · Google IT Support Professional · IBM DevOps · AWS Fundamentals
 
