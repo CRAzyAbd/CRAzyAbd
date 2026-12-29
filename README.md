@@ -1,37 +1,52 @@
-<img src="./assets/abdullah.svg" width="100%" alt="Abdullah Ahsan (HACKffee) — Detection engineering and Android security">
+<img src="./assets/abdullah.svg" width="100%" alt="Abdullah Ahsan (HACKffee) · Detection engineering and Android security">
 
 <p align="center">
   <a href="https://crazyabd.github.io/"><b>Portfolio</b></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/abdullah-ahsan-b38398221"><b>LinkedIn</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/CRAzyAbd?tab=repositories"><b>All repositories</b></a>
+  <a href="https://github.com/CRAzyAbd?tab=repositories"><b>Repositories</b></a>
 </p>
 
-I’m Abdullah, a computer science student specializing in **Cybersecurity and Digital Forensics** at VIT Bhopal. I build security tools that show which requests, packets, or process behaviors triggered an alert.
+I’m Abdullah, a B.Tech computer science student at **VIT Bhopal University** specializing in **Cybersecurity and Digital Forensics**. When an alert fires, I want to know which request, packet, or process triggered it. That’s the question behind my detection projects.
 
-## Currently building [GlassCage](https://github.com/CRAzyAbd/glasscage) & Upgrading [NIGHTWATCH](https://github.com/CRAzyAbd/nightwatch)
+## Featured work
 
-GlassCage is an interactive Android malware sandbox in development. I want to compare the permissions an app requests with what it actually does when I open it.
+### [NIGHTWATCH](https://github.com/CRAzyAbd/nightwatch) · Web application firewall
 
-The early prototypes [read APK permissions](https://github.com/CRAzyAbd/glasscage/blob/main/analyzer.py) with Androguard, [trace screen changes](https://github.com/CRAzyAbd/glasscage/blob/main/dynamic_analyzer.py) with Frida, and [log outbound HTTP requests](https://github.com/CRAzyAbd/glasscage/blob/main/network_monitor.py) with mitmproxy.
+I built a Python reverse proxy and a Flask dashboard to follow a web request from inspection to verdict. In the example below, three models flagged an ordinary book search with a combined score of **0.89**. No rule matched. NIGHTWATCH let the request through and marked it for review, so I could investigate the false positive.
 
-## Detection projects
+[![NIGHTWATCH traffic dashboard showing an allowed book search tagged for ML review](https://raw.githubusercontent.com/CRAzyAbd/nightwatch/c37c739e121ae42d2a8dd4ac780b604bfc9e6f13/screenshots/10-ml-review.png)](https://github.com/CRAzyAbd/nightwatch/blob/c37c739e121ae42d2a8dd4ac780b604bfc9e6f13/screenshots/10-ml-review.png)
 
-| Project | How it works |
+[Follow a request through NIGHTWATCH →](https://github.com/CRAzyAbd/nightwatch#follow-a-request)
+
+### More security projects
+
+| Project | What I built |
 | :--- | :--- |
-| **[NIGHTWATCH](https://github.com/CRAzyAbd/nightwatch)**<br>Web firewall | A Flask proxy checks IP reputation, then uses 30 rules and three ML models to decide which requests to block. [See the dashboard](https://github.com/CRAzyAbd/nightwatch/blob/main/screenshots/01-overview-dark.png) |
-| **[NIDS-ML](https://github.com/CRAzyAbd/nids-ml)**<br>Network IDS | I extract 36 features per network flow from packets captured with Scapy. A Random Forest classifies known attacks and an Isolation Forest flags unusual traffic. [Explore the alerts](https://github.com/CRAzyAbd/nids-ml/blob/main/assets/screenshots/dashboard-alerts.png) |
-| **[Keylogger Detector](https://github.com/CRAzyAbd/keylogger-detector)**<br>Linux monitor | It flags processes that read a keyboard device and connect to a remote host at regular intervals, without recording keystrokes. [Read the scoring logic](https://github.com/CRAzyAbd/keylogger-detector/blob/main/detector/scoring.py) |
+| **[NIDS-ML](https://github.com/CRAzyAbd/nids-ml)** | A network intrusion detector that groups packets into flows and extracts 36 features per flow. A Random Forest classifies known traffic patterns and an Isolation Forest flags unusual flows for the [alert dashboard](https://github.com/CRAzyAbd/nids-ml/blob/main/assets/screenshots/dashboard-alerts.png). |
+| **[Keylogger Detector](https://github.com/CRAzyAbd/keylogger-detector)** | A Linux monitor that correlates keyboard-device access with regular outbound connections. Its [scoring logic](https://github.com/CRAzyAbd/keylogger-detector/blob/main/detector/scoring.py) shows which behaviors raised an alert. |
+| **[GlassCage](https://github.com/CRAzyAbd/glasscage)** · In development | An Android sandbox for comparing an app’s requested permissions with its runtime behavior. The prototypes read APK permissions, trace screen changes, and log outbound HTTP requests. |
 
-## Beyond security
+Outside security, I built [RetailPulse](https://github.com/CRAzyAbd/RetailPulse) to reconcile PostgreSQL reports against retail transactions and [SoloSystem](https://github.com/CRAzyAbd/SoloSystem) to turn my daily routines into quests in an offline Android app.
 
-I built [RetailPulse](https://github.com/CRAzyAbd/RetailPulse) to reconcile PostgreSQL reports against retail transactions and [SoloSystem](https://github.com/CRAzyAbd/SoloSystem) to turn my daily routines into quests in an offline Android app.
+## Toolkit
 
-<details>
-<summary><b>Toolkit &amp; credentials</b></summary>
+- **Network and host monitoring** · `Scapy` `YARA` `Linux` `scikit-learn`
+- **Web and Android analysis** · `Burp Suite` `Frida` `Androguard` `mitmproxy` `Ghidra`
+- **Programming and development** · `Python` `SQL` `C` `C++` `Java` `Flask` `PostgreSQL` `Git` `Docker`
 
-- **Languages** · Python, SQL, C, C++, Java
-- **Security** · Burp Suite, Scapy, YARA, Frida, Androguard, mitmproxy, Ghidra
-- **Development** · Linux, Git, Docker, Flask, PostgreSQL, scikit-learn
-- **Certifications** · Microsoft SC-900, Google IT Support Professional Certificate, IBM DevOps Fundamentals, AWS Fundamentals
+## Experience and credentials
 
-</details>
+| Internship | Work |
+| :--- | :--- |
+| **Penetration Testing Intern** · Hack Secure<br>Apr–May 2025 | Practiced web application assessments covering injection, cross-site scripting, and access control. |
+| **Cybersecurity Intern** · Hacktify Cyber Security<br>Feb–Apr 2025 | Worked through web security and capture-the-flag exercises involving request forgery and access control. |
+
+- **Microsoft Certified: Security, Compliance, and Identity Fundamentals** (SC-900) · 920/1000
+- **Google IT Support Professional Certificate** · Google / Coursera
+- **DevOps Fundamentals** and **DevOps, Agile and Design Thinking** · IBM Career Education Program
+
+## GitHub activity
+
+[![Abdullah’s recent GitHub contributions by day](https://github-readme-activity-graph.vercel.app/graph?username=CRAzyAbd&bg_color=091c1a&color=b4d9d0&line=4dffb4&point=effff8&area=true&area_color=205c4b&hide_border=true&hide_title=true&radius=12)](https://github.com/search?q=author%3ACRAzyAbd&type=commits&s=committer-date&o=desc)
+
+[Browse my public commits →](https://github.com/search?q=author%3ACRAzyAbd&type=commits&s=committer-date&o=desc)

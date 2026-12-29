@@ -1,6 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 304" width="1200" height="304" role="img" aria-labelledby="title desc">
   <title id="title">Abdullah Ahsan · HACKffee</title>
   <desc id="desc">Detection engineering and Android security. A glowing shield floats inside a transparent cube wired to a circuit board.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: transmit 6s ease-in-out infinite; }
+      @keyframes transmit {
+        0%, 15% { stroke-dashoffset: 18; opacity: 0; }
+        25%, 67% { opacity: .9; }
+        82%, 100% { stroke-dashoffset: -248; opacity: 0; }
+      }
+    }
+  </style>
   <defs>
     <radialGradient id="ambient" cx="79%" cy="50%" r="68%" gradientTransform="translate(0 -.5) scale(1 2)">
       <stop stop-color="#0b423a"/><stop offset=".36" stop-color="#072822"/><stop offset="1" stop-color="#06100f"/>
@@ -26,6 +36,7 @@
     <g id="wires" fill="none" stroke-linejoin="round">
       <path d="M0 182l178-89h70l55-28M0 202l168-84h54l102-51M0 222l160-80h95l87-44M0 246l170-85h51l51 26h70M0 256l148-74 126 63h70M0 274l122-61 200 100M0 290l96-48 150 75" stroke="#218669" stroke-width="1.4"/>
       <path d="M96 134l82-41h70M117 165l46-23h92l35-18M89 211l81-40h47l51 26h30M78 235l70-35 83 42" stroke="#47ffb5" stroke-width="2"/>
+      <path class="signal" d="M24 170 178 93h70" fill="none" stroke="#c6ffea" stroke-width="3" stroke-linecap="round" stroke-dasharray="18 320" opacity="0"/>
       <use xlink:href="#led" x="248" y="93"/><use xlink:href="#led" x="290" y="124"/><use xlink:href="#led" x="231" y="242"/>
     </g>
   </defs>
