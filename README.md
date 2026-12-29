@@ -1,6 +1,10 @@
 <img src="./assets/abdullah.svg" width="100%" alt="Abdullah Ahsan (HACKffee) · Detection engineering and Android security">
 
 <p align="center">
+  <img src="./assets/intro.svg" width="640" alt="Hey, I’m Abdullah. Call me HACKffee. I trace packets, investigate alerts, and build Android analysis tools.">
+</p>
+
+<p align="center">
   <a href="https://crazyabd.github.io/"><b>Portfolio</b></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/abdullah-ahsan-b38398221"><b>LinkedIn</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/CRAzyAbd?tab=repositories"><b>Repositories</b></a>
@@ -46,6 +50,11 @@ Outside security, I built [RetailPulse](https://github.com/CRAzyAbd/RetailPulse)
 - **DevOps Fundamentals** and **DevOps, Agile and Design Thinking** · IBM Career Education Program
 
 ## GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=CRAzyAbd&amp;bg_color=091c1a&amp;title_color=4dffb4&amp;text_color=b4d9d0&amp;icon_color=4dffb4&amp;border_color=205c4b&amp;border_radius=14&amp;show_icons=true&amp;hide_rank=true" width="450" alt="Abdullah’s GitHub stats">
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=CRAzyAbd&amp;bg_color=091c1a&amp;title_color=4dffb4&amp;text_color=b4d9d0&amp;icon_color=4dffb4&amp;border_color=205c4b&amp;border_radius=14&amp;layout=compact" width="340" alt="Abdullah’s Top languages">
+</p>
 
 [![Abdullah’s recent GitHub contributions by day](https://github-readme-activity-graph.vercel.app/graph?username=CRAzyAbd&bg_color=091c1a&color=b4d9d0&line=4dffb4&point=effff8&area=true&area_color=205c4b&hide_border=true&hide_title=true&radius=12)](https://github.com/search?q=author%3ACRAzyAbd&type=commits&s=committer-date&o=desc)
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="76" viewBox="0 0 640 76" role="img" aria-labelledby="title">
+  <title id="title">HACKffee terminal introduction</title>
+  <style>
+    text { font: 22px monospace; fill: #d9fff0; }
+    .line, .cover { opacity: 0; }
+    .line-0 { opacity: 1; }
+    @media (prefers-reduced-motion: no-preference) {
+      .line { animation: select 15s step-end var(--delay) infinite; }
+      .cover { opacity: 1; animation: type 15s steps(var(--steps), end) var(--delay) infinite; }
+    }
+    @keyframes select { 0% { opacity: 1; } 33.333%, 100% { opacity: 0; } }
+    @keyframes type {
+      0% { transform: translateX(0); }
+      14%, 29% { transform: translateX(var(--travel)); }
+      33.333%, 100% { transform: translateX(0); }
+    }
+  </style>
+  <rect x=".5" y=".5" width="639" height="75" rx="14" fill="#091c1a" stroke="#205c4b"/>
+  <path d="m22 30 9 8-9 8" fill="none" stroke="#4dffb4" stroke-width="3"/>
+  <g class="line line-0" style="--delay:0s;--travel:468px;--steps:36">
+    <text x="58" y="49" textLength="468" lengthAdjust="spacingAndGlyphs">Hey, I’m Abdullah. Call me HACKffee.</text>
+    <g class="cover"><rect x="58" y="16" width="580" height="50" fill="#091c1a"/><path d="M59 27v26" stroke="#4dffb4" stroke-width="2"/></g>
+  </g>
+  <g class="line line-1" style="--delay:-10s;--travel:507px;--steps:39">
+    <text x="58" y="49" textLength="507" lengthAdjust="spacingAndGlyphs">I trace packets and investigate alerts.</text>
+    <g class="cover"><rect x="58" y="16" width="580" height="50" fill="#091c1a"/><path d="M59 27v26" stroke="#4dffb4" stroke-width="2"/></g>
+  </g>
+  <g class="line line-2" style="--delay:-5s;--travel:520px;--steps:40">
+    <text x="58" y="49" textLength="520" lengthAdjust="spacingAndGlyphs">On my bench: an Android malware sandbox.</text>
+    <g class="cover"><rect x="58" y="16" width="580" height="50" fill="#091c1a"/><path d="M59 27v26" stroke="#4dffb4" stroke-width="2"/></g>
+  </g>
+</svg>
