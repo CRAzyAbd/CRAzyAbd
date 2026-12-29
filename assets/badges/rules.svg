@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="30" viewBox="0 0 110 30" role="img" aria-labelledby="title">
+  <title id="title">Rules · YARA</title>
+  <rect width="110" height="30" rx="5" fill="#193730"/>
+  <path d="M58 0h47q5 0 5 5v20q0 5-5 5h-47Z" fill="#3c6265"/>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle">
+    <text x="29.0" y="19" fill="#d4e7df">RULES</text>
+    <text x="84.0" y="19" fill="#fff" font-weight="bold">YARA</text>
+  </g>
+</svg>

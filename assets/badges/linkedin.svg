@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="30" viewBox="0 0 154 30" role="img" aria-labelledby="title">
+  <title id="title">LinkedIn · Connect</title>
+  <rect width="154" height="30" rx="5" fill="#193730"/>
+  <path d="M80 0h69q5 0 5 5v20q0 5-5 5h-69Z" fill="#136582"/>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle">
+    <text x="40.0" y="19" fill="#d4e7df">LINKEDIN</text>
+    <text x="117.0" y="19" fill="#fff" font-weight="bold">CONNECT</text>
+  </g>
+</svg>

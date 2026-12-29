@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="30" viewBox="0 0 312 30" role="img" aria-labelledby="title">
+  <title id="title">Past-year milestone · 337 contributions</title>
+  <rect width="312" height="30" rx="5" fill="#193730"/>
+  <path d="M162 0h145q5 0 5 5v20q0 5-5 5h-145Z" fill="#566128"/>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle">
+    <text x="81.0" y="19" fill="#d4e7df">PAST-YEAR MILESTONE</text>
+    <text x="237.0" y="19" fill="#fff" font-weight="bold">337 CONTRIBUTIONS</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="30" viewBox="0 0 222 30" role="img" aria-labelledby="title">
+  <title id="title">Microsoft SC-900 · 920/1000</title>
+  <rect width="222" height="30" rx="5" fill="#193730"/>
+  <path d="M140 0h77q5 0 5 5v20q0 5-5 5h-77Z" fill="#096953"/>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle">
+    <text x="70.0" y="19" fill="#d4e7df">MICROSOFT SC-900</text>
+    <text x="181.0" y="19" fill="#fff" font-weight="bold">920/1000</text>
+  </g>
+</svg>

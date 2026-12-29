@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="30" viewBox="0 0 132 30" role="img" aria-labelledby="title">
+  <title id="title">Packets · Scapy</title>
+  <rect width="132" height="30" rx="5" fill="#193730"/>
+  <path d="M72 0h55q5 0 5 5v20q0 5-5 5h-55Z" fill="#07685a"/>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle">
+    <text x="36.0" y="19" fill="#d4e7df">PACKETS</text>
+    <text x="102.0" y="19" fill="#fff" font-weight="bold">SCAPY</text>
+  </g>
+</svg>

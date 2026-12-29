@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="139" height="30" viewBox="0 0 139 30" role="img" aria-labelledby="title">
+  <title id="title">APK · Androguard</title>
+  <rect width="139" height="30" rx="5" fill="#193730"/>
+  <path d="M42 0h92q5 0 5 5v20q0 5-5 5h-92Z" fill="#32634b"/>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle">
+    <text x="21.0" y="19" fill="#d4e7df">APK</text>
+    <text x="90.5" y="19" fill="#fff" font-weight="bold">ANDROGUARD</text>
+  </g>
+</svg>
